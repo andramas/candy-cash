@@ -1,0 +1,302 @@
+[
+  {
+    "level": 1,
+    "difficulty": "easy",
+    "time": 114,
+    "layout": "template-1"
+  },
+  {
+    "level": 2,
+    "difficulty": "easy",
+    "time": 113,
+    "layout": "template-2"
+  },
+  {
+    "level": 3,
+    "difficulty": "easy",
+    "time": 112,
+    "layout": "template-3"
+  },
+  {
+    "level": 4,
+    "difficulty": "easy",
+    "time": 111,
+    "layout": "template-1"
+  },
+  {
+    "level": 5,
+    "difficulty": "easy",
+    "time": 110,
+    "layout": "template-2"
+  },
+  {
+    "level": 6,
+    "difficulty": "easy",
+    "time": 108,
+    "layout": "template-3"
+  },
+  {
+    "level": 7,
+    "difficulty": "easy",
+    "time": 107,
+    "layout": "template-1"
+  },
+  {
+    "level": 8,
+    "difficulty": "easy",
+    "time": 106,
+    "layout": "template-2"
+  },
+  {
+    "level": 9,
+    "difficulty": "easy",
+    "time": 105,
+    "layout": "template-3"
+  },
+  {
+    "level": 10,
+    "difficulty": "easy",
+    "time": 104,
+    "layout": "template-1"
+  },
+  {
+    "level": 11,
+    "difficulty": "medium",
+    "time": 103,
+    "layout": "template-2"
+  },
+  {
+    "level": 12,
+    "difficulty": "medium",
+    "time": 102,
+    "layout": "template-3"
+  },
+  {
+    "level": 13,
+    "difficulty": "medium",
+    "time": 101,
+    "layout": "template-1"
+  },
+  {
+    "level": 14,
+    "difficulty": "medium",
+    "time": 100,
+    "layout": "template-2"
+  },
+  {
+    "level": 15,
+    "difficulty": "medium",
+    "time": 98,
+    "layout": "template-3"
+  },
+  {
+    "level": 16,
+    "difficulty": "medium",
+    "time": 97,
+    "layout": "template-1"
+  },
+  {
+    "level": 17,
+    "difficulty": "medium",
+    "time": 96,
+    "layout": "template-2"
+  },
+  {
+    "level": 18,
+    "difficulty": "medium",
+    "time": 95,
+    "layout": "template-3"
+  },
+  {
+    "level": 19,
+    "difficulty": "medium",
+    "time": 94,
+    "layout": "template-1"
+  },
+  {
+    "level": 20,
+    "difficulty": "medium",
+    "time": 93,
+    "layout": "template-2"
+  },
+  {
+    "level": 21,
+    "difficulty": "medium",
+    "time": 92,
+    "layout": "template-3"
+  },
+  {
+    "level": 22,
+    "difficulty": "medium",
+    "time": 91,
+    "layout": "template-1"
+  },
+  {
+    "level": 23,
+    "difficulty": "medium",
+    "time": 90,
+    "layout": "template-2"
+  },
+  {
+    "level": 24,
+    "difficulty": "medium",
+    "time": 89,
+    "layout": "template-3"
+  },
+  {
+    "level": 25,
+    "difficulty": "medium",
+    "time": 88,
+    "layout": "template-1"
+  },
+  {
+    "level": 26,
+    "difficulty": "medium",
+    "time": 86,
+    "layout": "template-2"
+  },
+  {
+    "level": 27,
+    "difficulty": "medium",
+    "time": 85,
+    "layout": "template-3"
+  },
+  {
+    "level": 28,
+    "difficulty": "medium",
+    "time": 84,
+    "layout": "template-1"
+  },
+  {
+    "level": 29,
+    "difficulty": "medium",
+    "time": 83,
+    "layout": "template-2"
+  },
+  {
+    "level": 30,
+    "difficulty": "medium",
+    "time": 82,
+    "layout": "template-3"
+  },
+  {
+    "level": 31,
+    "difficulty": "hard",
+    "time": 81,
+    "layout": "template-1"
+  },
+  {
+    "level": 32,
+    "difficulty": "hard",
+    "time": 80,
+    "layout": "template-2"
+  },
+  {
+    "level": 33,
+    "difficulty": "hard",
+    "time": 79,
+    "layout": "template-3"
+  },
+  {
+    "level": 34,
+    "difficulty": "hard",
+    "time": 78,
+    "layout": "template-1"
+  },
+  {
+    "level": 35,
+    "difficulty": "hard",
+    "time": 76,
+    "layout": "template-2"
+  },
+  {
+    "level": 36,
+    "difficulty": "hard",
+    "time": 75,
+    "layout": "template-3"
+  },
+  {
+    "level": 37,
+    "difficulty": "hard",
+    "time": 74,
+    "layout": "template-1"
+  },
+  {
+    "level": 38,
+    "difficulty": "hard",
+    "time": 73,
+    "layout": "template-2"
+  },
+  {
+    "level": 39,
+    "difficulty": "hard",
+    "time": 72,
+    "layout": "template-3"
+  },
+  {
+    "level": 40,
+    "difficulty": "hard",
+    "time": 71,
+    "layout": "template-1"
+  },
+  {
+    "level": 41,
+    "difficulty": "hard",
+    "time": 70,
+    "layout": "template-2"
+  },
+  {
+    "level": 42,
+    "difficulty": "hard",
+    "time": 69,
+    "layout": "template-3"
+  },
+  {
+    "level": 43,
+    "difficulty": "hard",
+    "time": 68,
+    "layout": "template-1"
+  },
+  {
+    "level": 44,
+    "difficulty": "hard",
+    "time": 67,
+    "layout": "template-2"
+  },
+  {
+    "level": 45,
+    "difficulty": "hard",
+    "time": 66,
+    "layout": "template-3"
+  },
+  {
+    "level": 46,
+    "difficulty": "hard",
+    "time": 64,
+    "layout": "template-1"
+  },
+  {
+    "level": 47,
+    "difficulty": "hard",
+    "time": 63,
+    "layout": "template-2"
+  },
+  {
+    "level": 48,
+    "difficulty": "hard",
+    "time": 62,
+    "layout": "template-3"
+  },
+  {
+    "level": 49,
+    "difficulty": "hard",
+    "time": 61,
+    "layout": "template-1"
+  },
+  {
+    "level": 50,
+    "difficulty": "hard",
+    "time": 60,
+    "layout": "template-2"
+  }
+]
